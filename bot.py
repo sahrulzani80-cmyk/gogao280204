@@ -62,7 +62,7 @@ SLOT_FILL_INT = 0.01
 
 # Scoring & Filter
 MIN_SCORE             = 55   # threshold untuk TRENDING regime
-MIN_SCORE_EXHAUSTION  = 65   # threshold lebih tinggi untuk EXHAUSTION
+MIN_SCORE_EXHAUSTION  = 70   # threshold lebih tinggi untuk EXHAUSTION
                               # v20.7: 55→65 karena EXHAUSTION WR=58% vs BEP=58.1%
                               # Sinyal score 55-64 di EXHAUSTION terlalu banyak false positive
 SLIPPAGE_GUARD = 0.0015
